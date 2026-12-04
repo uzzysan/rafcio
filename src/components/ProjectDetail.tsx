@@ -144,6 +144,7 @@ export function ProjectDetail({ project }: { project: Project }) {
                   href={project.link}
                   target="_blank"
                   rel="noopener noreferrer"
+                  data-umami-event="Open project click"
                   className={`${PRIMARY_PILL} w-full sm:w-auto`}
                 >
                   {t('openProject')}
@@ -157,6 +158,7 @@ export function ProjectDetail({ project }: { project: Project }) {
                   href="https://suppi.pl/rafcio"
                   target="_blank"
                   rel="noopener noreferrer"
+                  data-umami-event="Support click"
                   className={`${DARK_PILL} w-full sm:w-auto`}
                 >
                   <Heart size={16} aria-hidden="true" />
