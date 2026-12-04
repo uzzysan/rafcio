@@ -1,10 +1,27 @@
 import Script from 'next/script';
 
-function getUmamiSettingOrDefault(value: string | undefined, fallback: string): string {
-    if (typeof value !== 'string' || value.trim() === '') {
-        return fallback;
+type UmamiSettings = {
+    scriptUrl: string;
+    websiteId: string;
+};
+
+function resolveUmamiSettings(
+    scriptUrl: string | undefined,
+    websiteId: string | undefined
+): UmamiSettings {
+    if (
+        typeof scriptUrl === 'string' &&
+        scriptUrl.trim() !== '' &&
+        typeof websiteId === 'string' &&
+        websiteId.trim() !== ''
+    ) {
+        return { scriptUrl, websiteId };
     }
-    return value;
+
+    return {
+        scriptUrl: 'https://stats.uzzy.cloud/script.js',
+        websiteId: 'dcbb6f66-8e9d-4621-a9f1-818dcf8c4119',
+    };
 }
 
 export function Analytics() {
@@ -15,7 +32,7 @@ export function Analytics() {
 
     try {
         validatedUrl = new URL(
-            getUmamiSettingOrDefault(umamiScriptUrl, 'https://stats.uzzy.cloud/script.js')
+            resolveUmamiSettings(umamiScriptUrl, umamiWebsiteId).scriptUrl
         );
     } catch {
         return null;
@@ -28,10 +45,9 @@ export function Analytics() {
     return (
         <Script
             src={validatedUrl.toString()}
-            data-website-id={getUmamiSettingOrDefault(
-                umamiWebsiteId,
-                'dcbb6f66-8e9d-4621-a9f1-818dcf8c4119'
-            )}
+            data-website-id={
+                resolveUmamiSettings(umamiScriptUrl, umamiWebsiteId).websiteId
+            }
             data-domains="maculewicz.pro,www.maculewicz.pro"
             strategy="afterInteractive"
         />
