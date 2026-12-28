@@ -249,6 +249,31 @@
               "body": "Zewnętrzne katalogi trafiają do aplikacji jako wersjonowane migawki JSON z walidacją struktury i referencji pól oraz relacji."
             }
           ]
+        },
+        "agd_support": {
+          "eyebrow": "Kody błędów AGD",
+          "title": "AGD Support",
+          "description": "Wyszukiwarka kodów błędów sprzętu AGD — od kodu z wyświetlacza do prawdopodobnej przyczyny usterki.",
+          "detail": "Baza kodów błędów pralek, zmywarek, lodówek, piekarników i innych urządzeń popularnych marek, z wyszukiwaniem po kodzie i po objawie.",
+          "tagline": "Wpisz kod, dowiedz się, co się stało",
+          "summary": "Wyszukiwarka kodów błędów sprzętu AGD: znaczenie kodów z wyświetlaczy urządzeń popularnych marek, po polsku i po angielsku.",
+          "metaDescription": "AGD Support to wyszukiwarka kodów błędów sprzętu AGD: pralki, zmywarki, lodówki, piekarniki. Sprawdź, co oznacza kod na wyświetlaczu urządzenia.",
+          "overview": "Wyświetlacz pralki pokazuje E23, a instrukcja obsługi zniknęła lata temu. AGD Support pozwala wpisać kod — albo opisać objaw, np. „nie odpompowuje wody” — i sprawdzić, co on oznacza oraz od czego zacząć diagnozę.",
+          "context": "Wyszukiwarka działa w dwóch językach (PL/EN) i opiera się na katalogu kodów popularnych marek — Bosch, Samsung, LG, Electrolux, Miele, Beko, Amica, Whirlpool i innych — oraz typów urządzeń: pralek i pralko-suszarek, zmywarek, lodówek i zamrażarek, piekarników, płyt grzewczych z indukcją, mikrofalówek i ekspresów do kawy.",
+          "highlights": [
+            {
+              "title": "Kod albo objaw",
+              "body": "Wpisz kod z wyświetlacza albo opisz, co się dzieje z urządzeniem — wyszukiwarka podpowiada pasujące wyniki."
+            },
+            {
+              "title": "Wiele marek i typów urządzeń",
+              "body": "Kody dla pralek, zmywarek, lodówek, piekarników, płyt i ekspresów — m.in. marek Bosch, Samsung, LG, Electrolux, Miele i Amica."
+            },
+            {
+              "title": "Po polsku i po angielsku",
+              "body": "Interfejs i opisy kodów są dostępne w dwóch językach — przełącznik PL/EN znajdziesz w nagłówku strony."
+            }
+          ]
         }
       },
       "featured": "Wybrane",

@@ -64,6 +64,15 @@ export const projects: Project[] = [
         logoTransparent: false,
         status: 'live',
     },
+    {
+        id: 'agd_support',
+        slug: 'agd-support',
+        tags: ['Python', 'Flask', 'AGD', 'i18n'],
+        link: 'https://agdsupport.uzzy.cloud',
+        logoUrl: '/agd_support_logo.svg',
+        logoTransparent: false,
+        status: 'live',
+    },
 ];
 
 export function getProjectBySlug(slug: string): Project | undefined {

@@ -249,6 +249,31 @@
               "body": "External catalogs reach the app as versioned JSON snapshots with validated structure and field/relation references."
             }
           ]
+        },
+        "agd_support": {
+          "eyebrow": "Appliance error codes",
+          "title": "AGD Support",
+          "description": "A search engine for home-appliance error codes — from the code on the display to the likely cause.",
+          "detail": "A database of error codes for washing machines, dishwashers, refrigerators, ovens and other appliances from popular brands, searchable by code and by symptom.",
+          "tagline": "Type the code, learn what happened",
+          "summary": "A search engine for home-appliance error codes: what display codes mean on popular brands, in Polish and English.",
+          "metaDescription": "AGD Support is a search engine for home-appliance error codes: washing machines, dishwashers, refrigerators, ovens. Check what the code on your appliance's display means.",
+          "overview": "The washing machine shows E23 and the manual disappeared years ago. AGD Support lets you type the code — or describe the symptom, e.g. “not draining” — and check what it means and where to start troubleshooting.",
+          "context": "The search works in two languages (PL/EN) and builds on a catalog of codes for popular brands — Bosch, Samsung, LG, Electrolux, Miele, Beko, Amica, Whirlpool and others — and appliance types: washing machines and washer-dryers, dishwashers, refrigerators and freezers, ovens, hobs including induction, microwaves and coffee machines.",
+          "highlights": [
+            {
+              "title": "Code or symptom",
+              "body": "Type the code from the display or describe what the appliance does — the search suggests matching results."
+            },
+            {
+              "title": "Many brands and appliance types",
+              "body": "Codes for washing machines, dishwashers, refrigerators, ovens, hobs and coffee machines — including Bosch, Samsung, LG, Electrolux, Miele and Amica."
+            },
+            {
+              "title": "Polish and English",
+              "body": "The interface and code descriptions come in two languages — the PL/EN switch is in the page header."
+            }
+          ]
         }
       },
       "featured": "Selected",

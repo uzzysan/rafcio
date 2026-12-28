@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="AGD Support">
+  <defs>
+    <linearGradient id="agd-plate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#166b68"/>
+      <stop offset="1" stop-color="#0e4543"/>
+    </linearGradient>
+    <linearGradient id="agd-sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- plate -->
+  <rect x="8" y="8" width="496" height="496" rx="116" fill="url(#agd-plate)"/>
+  <rect x="8" y="8" width="496" height="496" rx="116" fill="url(#agd-sheen)"/>
+  <rect x="8" y="8" width="496" height="496" rx="116" fill="none" stroke="#a8e9dc" stroke-opacity="0.22" stroke-width="4"/>
+
+  <!-- appliance body -->
+  <rect x="150" y="100" width="212" height="312" rx="36" fill="none" stroke="#a8e9dc" stroke-width="16" stroke-linejoin="round"/>
+
+  <!-- error-code display -->
+  <rect x="186" y="134" width="140" height="48" rx="10" fill="#a8e9dc" fill-opacity="0.12"/>
+  <g stroke="#a8e9dc" fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <!-- E -->
+    <path d="M207 140 V172"/>
+    <path d="M207 140 H233"/>
+    <path d="M207 156 H229"/>
+    <path d="M207 172 H233"/>
+    <!-- 0 -->
+    <rect x="245" y="140" width="28" height="32" rx="9"/>
+    <!-- 1 -->
+    <path d="M288 151 L297 140 V172"/>
+  </g>
+
+  <!-- drum -->
+  <circle cx="256" cy="300" r="92" fill="none" stroke="#a8e9dc" stroke-width="16"/>
+  <path d="M200 300 A56 56 0 0 1 312 300" fill="none" stroke="#a8e9dc" stroke-width="10" stroke-opacity="0.55" stroke-linecap="round"/>
+</svg>
